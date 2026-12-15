@@ -58,7 +58,6 @@ Load only the skill relevant to the task. Local contracts override generic examp
 - [franer-activities](.agents/skills/franer-activities/SKILL.md): Activity settings, sandbox and submission contracts.
 - [github-actions-hardening](.agents/skills/github-actions-hardening/SKILL.md): Author/review GitHub Actions workflows.
 - [playwright-cli](.agents/skills/playwright-cli/SKILL.md): Terminal browser exploration; keep the existing test runner.
-- [security-audit](.agents/skills/security-audit/SKILL.md): Requested vulnerability audits.
 - [wp-performance](.agents/skills/wp-performance/SKILL.md): Measured backend performance work.
 - [wp-plugin-development](.agents/skills/wp-plugin-development/SKILL.md): WordPress hooks, lifecycle and settings.
 - [wp-plugin-directory-guidelines](.agents/skills/wp-plugin-directory-guidelines/SKILL.md): Distribution/readme and directory checks.
