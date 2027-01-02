@@ -7,7 +7,7 @@ Embedded foRms). These conventions are enforced by PHPCS and CI.
 
 - Follow the [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/)
   for PHP, HTML, CSS and JavaScript.
-- Use **spaces** for indentation, with **four spaces** per level (never tabs).
+- Use **tabs** for indentation in PHP, as PHPCS enforces.
 - Use **Yoda conditions** in comparisons (e.g. `'1.0' !== $schema_version`).
 - Use `snake_case` for functions, methods and variables; `CamelCase` with the `Franer_` prefix for
   classes (e.g. `Franer_Site_Repository`).

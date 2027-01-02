@@ -91,7 +91,7 @@ Run `make help` to list every available target.
 ### Working with AI coding agents
 
 Project conventions for agents live in [`AGENTS.md`](AGENTS.md), which
-[`CLAUDE.md`](CLAUDE.md) points at so every assistant reads the same rules.
+[`CLAUDE.md`](CLAUDE.md) imports so every assistant reads the same rules.
 
 Reusable procedures ship as agent skills in `.agents/skills/` and
 `.claude/skills/`, installed with `gh skill add`. They cover plugin

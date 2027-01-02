@@ -35,6 +35,7 @@ submissions. WordPress 6.1+, PHP 8.0+; use the existing wp-env configuration.
 ## Working conventions
 
 - Branches use English names with `feature/` or `hotfix/`; PRs target `main`.
+- [`CONVENTIONS.md`](CONVENTIONS.md) is the longer style guide; keep it in step with this file.
 - Follow the repository PHPCS ruleset and current source. English PHPDoc precedes
   functions/methods. Unslash request data before sanitizing; escape at output.
 - Check capabilities and resource ownership as well as nonces at write boundaries;
@@ -85,5 +86,6 @@ installed skills, and opens a review PR on `main`. It never merges updates.
 Review prompt diffs as behavior changes. PRs made with the default GitHub token
 may not trigger CI; do not assume green checks will appear automatically.
 
-Maintainer preference: use `actions/checkout@v7` and
-`erseco/update-agent-skills@v1`. Use `peter-evans/create-pull-request@v8` too. Keep all actions in the skill-update workflow on version tags, not SHAs.
+Maintainer preference: in the skill-update workflow, `actions/checkout@v7` and
+`peter-evans/create-pull-request@v8` use version tags, while
+`erseco/update-agent-skills` is pinned to the commit SHA of a reviewed release.
